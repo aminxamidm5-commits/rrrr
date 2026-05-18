@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 100px;
+    align-items: center;
+}
+.link{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.link > a{
+    text-decoration: none;
+    color: gray;
+    font-weight: 900;
+}
+.header_button > button{
+    background-color: #2BD0D0;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 9px 24px;
+    border-radius: 40px;
+    border: none;
+}
+
+button{
+     background-color: #2BD0D0;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 9px 24px;
+    border-radius: 40px;
+    border: none;
+
+    
+}
+
+h1{
+    font-size: 80px;
+}
+
+.first{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 100px;
+    margin-bottom: 50px;
+}
+.second{
+    background-color: #4d1a1a;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 120px 0 40px 0;
+    position: relative;
+}
+.position{
+    background-color: #3A3054;
+    padding: 52px 64px;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 170px;
+   
+   
+    
+
+}
+.input{
+    width: 769px;
+    padding: 14px 32px;
+    border-radius: 10px;
+    border: none;
+
+}
+.form_button{
+    background-color: #2BD0D0;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 12px 32px;
+    border-radius: 10px;
+    border: none;
+}
+
+    
+
